@@ -25,9 +25,9 @@ sete estágios de ciclo de vida e a regra de que **uma Issue aberta não é trab
 aprovado**. A fonte de verdade é o repositório `docs`:
 
 - **Modelo** — taxonomia, lifecycle, metadados, hierarquia e views do Project:
-  [`governance/WORK-MANAGEMENT.md`](https://github.com/BrasilDataHub/docs/blob/main/governance/WORK-MANAGEMENT.md)
+  [`governance/WORK-MANAGEMENT.md`](https://github.com/brasildatahub/docs/blob/main/governance/WORK-MANAGEMENT.md)
 - **Protocolo para agentes** — o que consultar, quando é permitido executar:
-  [`engineering/AGENT-WORK-PROTOCOL.md`](https://github.com/BrasilDataHub/docs/blob/main/engineering/AGENT-WORK-PROTOCOL.md)
+  [`engineering/AGENT-WORK-PROTOCOL.md`](https://github.com/brasildatahub/docs/blob/main/engineering/AGENT-WORK-PROTOCOL.md)
 
 Alterou um formulário aqui? Confira se o modelo continua descrito corretamente lá,
 no mesmo trabalho.

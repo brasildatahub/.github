@@ -6,7 +6,7 @@ repositório `.github` público.
 
 Este arquivo é um **índice**. Ele não contém regra — leia os documentos abaixo,
 que são a fonte de verdade
-([`AGENT-ENTRYPOINTS.md`](https://github.com/BrasilDataHub/docs/blob/main/standards/AGENT-ENTRYPOINTS.md)).
+([`AGENT-ENTRYPOINTS.md`](https://github.com/brasildatahub/docs/blob/main/standards/AGENT-ENTRYPOINTS.md)).
 
 ## Este repositório
 
@@ -16,9 +16,9 @@ que são a fonte de verdade
 
 | Assunto | Documento |
 |---|---|
-| Tipos, ciclo de vida, campos, hierarquia, Project | [`docs/governance/WORK-MANAGEMENT.md`](https://github.com/BrasilDataHub/docs/blob/main/governance/WORK-MANAGEMENT.md) |
-| Como um agente cria, executa e conclui uma Issue | [`docs/engineering/AGENT-WORK-PROTOCOL.md`](https://github.com/BrasilDataHub/docs/blob/main/engineering/AGENT-WORK-PROTOCOL.md) |
-| Padrões globais do ecossistema | [`docs/AGENTS.md`](https://github.com/BrasilDataHub/docs/blob/main/AGENTS.md) |
+| Tipos, ciclo de vida, campos, hierarquia, Project | [`docs/governance/WORK-MANAGEMENT.md`](https://github.com/brasildatahub/docs/blob/main/governance/WORK-MANAGEMENT.md) |
+| Como um agente cria, executa e conclui uma Issue | [`docs/engineering/AGENT-WORK-PROTOCOL.md`](https://github.com/brasildatahub/docs/blob/main/engineering/AGENT-WORK-PROTOCOL.md) |
+| Padrões globais do ecossistema | [`docs/AGENTS.md`](https://github.com/brasildatahub/docs/blob/main/AGENTS.md) |
 
 ## Ao alterar um formulário
 
