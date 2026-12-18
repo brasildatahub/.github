@@ -8,6 +8,10 @@ Este arquivo é um **índice**. Ele não contém regra — leia os documentos ab
 que são a fonte de verdade
 ([`AGENT-ENTRYPOINTS.md`](https://github.com/brasildatahub/docs/blob/main/standards/AGENT-ENTRYPOINTS.md)).
 
+**Sincronize o repositório com o remoto antes da primeira alteração.** Este projeto
+pode ter avançado em outra máquina, VPS ou sessão de agente — o procedimento está em
+[`ENGINEERING-STANDARDS.md`](https://github.com/brasildatahub/docs/blob/main/engineering/ENGINEERING-STANDARDS.md#sincronização-antes-de-trabalhar).
+
 ## Este repositório
 
 - [`README.md`](README.md) — o que ele publica e como é herdado
